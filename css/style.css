@@ -8,3 +8,9 @@
 .album-card {
     max-width: 200px;
 }
+
+.album-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
